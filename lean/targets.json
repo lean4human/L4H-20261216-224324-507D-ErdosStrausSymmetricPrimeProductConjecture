@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-224324-507D-ErdosStrausSymmetricPrimeProductConjecture",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "1a101562f2c56f863a75c14d64cde72d8bd7705dc27c5b8217a340d9ca0cf0a1",
+      "source": {
+        "revision": "ce1281fb9cb09ec484ba16f63370b32a36c9507c",
+        "path": "README.md",
+        "sha256": "c40a1a00e228d4842979b3f593b86c36341039ffbc57eb67fb4dc5c1088157b4",
+        "authors": [
+          "Paul Erdős",
+          "Ernst G. Straus"
+        ],
+        "locator": "Printed p. 140 (PDF p. 5), equation (19) and the sentence beginning “We also made the following related conjecture”, with the index range clarified on printed p. 141.",
+        "prior_credit": "Paul Erdős and Ernst G. Straus proposed this conjecture. Carl Pomerance proved John L. Selfridge’s opposing conjecture in 1979 by establishing the strict reverse inequality at every allowed offset for infinitely many central primes."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every sufficiently large $k$, does there exist an integer $i$ with $1\\le i<k$ such that\n$$\np_k^2 < p_{k-i}p_{k+i}?\n$$",
+          "title": "Erdős and Straus’s conjecture on products of symmetrically indexed primes",
+          "value": "The target captures the eventual existence of a positive symmetric offset with a larger prime product. It fixes the indexing and the direction of the strict inequality."
+        },
+        "zh": {
+          "statement": "对每个充分大的 $k$，是否都存在整数 $i$ 满足 $1\\le i<k$，使得\n$$\np_k^2 < p_{k-i}p_{k+i}?\n$$",
+          "title": "埃尔德什与施特劳斯关于对称下标素数乘积的猜想",
+          "value": "目标明确询问每个充分靠后的中心素数能否找到一个正的对称偏移，使两侧素数的乘积严格更大，并固定了下标与不等号的方向。"
+        }
+      }
+    }
+  }
 }
